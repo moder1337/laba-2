@@ -5,6 +5,7 @@ class Task {
   bool isCompleted;
   String category;
   DateTime date;
+  String priority;
 
   Task({
     required this.id,
@@ -13,5 +14,6 @@ class Task {
     required this.isCompleted,
     required this.category,
     required this.date,
+    this.priority = 'Середній',
   });
 }
